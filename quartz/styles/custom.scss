@@ -37,15 +37,77 @@ body {
   }
 }
 
-// text wordmark
-.page-title {
-  font-family: var(--titleFont);
-  font-weight: 500;
-  letter-spacing: 0.08em;
+// header logo (quartz/components/DiruLogo.tsx)
+:root {
+  --diruVine: #4e6b45;
+  --diruInk: #2b2a24;
+  --diruDisc: #f5f2ea;
+}
 
+:root[saved-theme="dark"] {
+  --diruVine: #a8cc98;
+  --diruInk: #f3efe4;
+  --diruDisc: #1e2b24;
+}
+
+.page-title {
   a {
-    color: var(--dark);
-    font-weight: 500;
+    display: flex;
+    justify-content: center;
+  }
+
+  // the seal file keeps its dark colors; CSS swaps them per theme
+  .diru-seal {
+    width: 11.25rem;
+    height: 11.25rem;
+    letter-spacing: 0;
+
+    [stroke="#F3EFE4"] {
+      stroke: var(--diruInk);
+    }
+
+    [fill="#F3EFE4"] {
+      fill: var(--diruInk);
+    }
+
+    [stroke="#A8CC98"] {
+      stroke: var(--diruVine);
+    }
+
+    [fill="#1E2B24"] {
+      fill: var(--diruDisc);
+    }
+  }
+
+  // narrow screens: the vine "I" alone (its file keeps light colors)
+  .diru-symbol {
+    display: none;
+    width: auto;
+    height: 2.9rem;
+    overflow: visible;
+    letter-spacing: 0;
+
+    [stroke="#4E6B45"] {
+      stroke: var(--diruVine);
+    }
+
+    text[fill="#2B2A24"] {
+      fill: var(--diruInk);
+    }
+
+    [fill="#F5F2EA"] {
+      fill: var(--light);
+    }
+  }
+
+  @media all and (max-width: 800px) {
+    .diru-seal {
+      display: none;
+    }
+
+    .diru-symbol {
+      display: block !important; // beats the inline default in DiruLogo.tsx
+    }
   }
 }
 

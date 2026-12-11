@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="97" fill="#1E2B24" stroke="#F3EFE4" stroke-width="2.2"/>
+  <circle cx="100" cy="100" r="91" fill="none" stroke="#F3EFE4" stroke-width="0.8"/>
+  <circle cx="100" cy="100" r="64" fill="none" stroke="#F3EFE4" stroke-width="0.8"/>
+  <text x="100" y="27" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">D</text>
+  <text x="100" y="27" transform="matrix(0.989776, 0.142629, -0.142629, 0.989776, 15.2853, -13.2405)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">O</text>
+  <text x="100" y="27" transform="matrix(0.909961, 0.414693, -0.414693, 0.909961, 50.4732, -32.4655)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">I</text>
+  <text x="100" y="27" transform="matrix(0.755853, 0.654741, -0.654741, 0.755853, 89.8887, -41.0594)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">R</text>
+  <text x="100" y="27" transform="matrix(0.654741, 0.755853, -0.755853, 0.654741, 110.111, -41.0594)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">E</text>
+  <text x="100" y="27" transform="matrix(0.54024, 0.841511, -0.841511, 0.54024, 130.127, -38.1751)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">A</text>
+  <text x="100" y="27" transform="matrix(0.414693, 0.909961, -0.909961, 0.414693, 149.527, -32.4655)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">L</text>
+  <text x="100" y="27" transform="matrix(0.282341, 0.959314, -0.959314, 0.282341, 167.697, -24.1655)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">L</text>
+  <text x="100" y="27" transform="matrix(0.142629, 0.989776, -0.989776, 0.142629, 184.715, -13.2405)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">Y</text>
+  <text x="100" y="27" transform="matrix(-0.142629, 0.989776, -0.989776, -0.142629, 213.241, 15.2853)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">U</text>
+  <text x="100" y="27" transform="matrix(-0.282341, 0.959314, -0.959314, -0.282341, 224.166, 32.3028)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">N</text>
+  <text x="100" y="27" transform="matrix(-0.414693, 0.909961, -0.909961, -0.414693, 232.465, 50.4732)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">D</text>
+  <text x="100" y="27" transform="matrix(-0.54024, 0.841511, -0.841511, -0.54024, 238.175, 69.8729)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">E</text>
+  <text x="100" y="27" transform="matrix(-0.654741, 0.755854, -0.755854, -0.654741, 241.059, 89.8887)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">R</text>
+  <text x="100" y="27" transform="matrix(-0.755854, 0.654741, -0.654741, -0.755854, 241.059, 110.111)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">S</text>
+  <text x="100" y="27" transform="matrix(-0.841511, 0.54024, -0.54024, -0.841511, 238.175, 130.127)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">T</text>
+  <text x="100" y="27" transform="matrix(-0.909961, 0.414693, -0.414693, -0.909961, 232.465, 149.527)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">A</text>
+  <text x="100" y="27" transform="matrix(-0.959314, 0.282341, -0.282341, -0.959314, 224.166, 167.697)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">N</text>
+  <text x="100" y="27" transform="matrix(-0.989776, 0.142629, -0.142629, -0.989776, 213.241, 184.715)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">D</text>
+  <text x="100" y="27" transform="matrix(-0.989776, -0.142629, 0.142629, -0.989776, 184.715, 213.241)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">·</text>
+  <text x="100" y="27" transform="matrix(-0.909961, -0.414693, 0.414693, -0.909961, 149.527, 232.465)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">A</text>
+  <text x="100" y="27" transform="matrix(-0.755854, -0.654741, 0.654741, -0.755854, 110.111, 241.059)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">D</text>
+  <text x="100" y="27" transform="matrix(-0.654741, -0.755854, 0.755854, -0.654741, 89.8887, 241.059)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">I</text>
+  <text x="100" y="27" transform="matrix(-0.54024, -0.841511, 0.841511, -0.54024, 69.8729, 238.175)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">G</text>
+  <text x="100" y="27" transform="matrix(-0.414693, -0.909961, 0.909961, -0.414693, 50.4732, 232.465)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">I</text>
+  <text x="100" y="27" transform="matrix(-0.282341, -0.959314, 0.959314, -0.282341, 32.3027, 224.166)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">T</text>
+  <text x="100" y="27" transform="matrix(-0.142629, -0.989776, 0.989776, -0.142629, 15.2853, 213.241)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">A</text>
+  <text x="100" y="27" transform="matrix(0, -1, 1, 0, 0, 200)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">L</text>
+  <text x="100" y="27" transform="matrix(0.282341, -0.959314, 0.959314, 0.282341, -24.1655, 167.697)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">G</text>
+  <text x="100" y="27" transform="matrix(0.414693, -0.909961, 0.909961, 0.414693, -32.4655, 149.527)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">A</text>
+  <text x="100" y="27" transform="matrix(0.54024, -0.841511, 0.841511, 0.54024, -38.1751, 130.127)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">R</text>
+  <text x="100" y="27" transform="matrix(0.654741, -0.755854, 0.755854, 0.654741, -41.0594, 110.111)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">D</text>
+  <text x="100" y="27" transform="matrix(0.755854, -0.654741, 0.654741, 0.755854, -41.0594, 89.8887)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">E</text>
+  <text x="100" y="27" transform="matrix(0.841511, -0.54024, 0.54024, 0.841511, -38.1751, 69.873)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">N</text>
+  <text x="100" y="27" transform="matrix(0.959314, -0.282341, 0.282341, 0.959314, -24.1655, 32.3027)" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="12.5" fill="#F3EFE4">·</text>
+  <g transform="matrix(0.504348 0 0 0.504348 74.7826 62.1739)">
+    <path d="M69.0 117.8 L68.6 115.8 L67.9 113.8 L66.8 111.8 L65.3 109.8 L63.4 107.8 L61.3 105.7 L59.0 103.7 L56.4 101.7 L53.7 99.7 L50.9 97.7 L48.1 95.7 L45.4 93.6 L42.7 91.6 L40.2 89.6 L37.9 87.6 L35.9 85.6 L34.2 83.6 L32.8 81.5 L31.8 79.5 L31.2 77.5 L31.0 75.5 L31.2 73.5" fill="none" stroke="#A8CC98" stroke-width="2.4" stroke-linecap="round" opacity="0.5"/>
+    <path d="M68.9 31.2 L68.4 29.1 L67.6 27.1 L66.3 25.1 L64.7 23.1 L62.8 21.1 L60.6 19.1 L58.1 17.0 L55.5 15.0 L52.8 13.0 L50.0 11.0" fill="none" stroke="#A8CC98" stroke-width="2.4" stroke-linecap="round" opacity="0.5"/>
+    <text x="50" y="146" text-anchor="middle" font-family="Cinzel, serif" font-weight="500" font-size="210" fill="#F3EFE4">I</text>
+    <path d="M50.0 140.0 L52.8 138.0 L55.5 136.0 L58.1 134.0 L60.6 131.9 L62.8 129.9 L64.7 127.9 L66.3 125.9 L67.6 123.9 L68.4 121.9 L68.9 119.8 L69.0 117.8" fill="none" stroke="#A8CC98" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M31.2 73.5 L31.8 71.5 L32.8 69.5 L34.2 67.4 L35.9 65.4 L37.9 63.4 L40.2 61.4 L42.7 59.4 L45.4 57.4 L48.1 55.3 L50.9 53.3 L53.7 51.3 L56.4 49.3 L59.0 47.3 L61.3 45.3 L63.4 43.2 L65.3 41.2 L66.8 39.2 L67.9 37.2 L68.6 35.2 L69.0 33.2 L68.9 31.2" fill="none" stroke="#A8CC98" stroke-width="2.4" stroke-linecap="round"/>
+    <g transform="matrix(1.02394, -0.716971, 0.716971, 1.02394, 69, 118.5)">
+      <path d="M0 0 C4 -5 11 -5.5 16 0 C11 5.5 4 5 0 0 Z" fill="#1E2B24" stroke="#A8CC98" stroke-width="0.88"/>
+      <path d="M0 0 L15 0 M5 0 L7.5 -3 M9 0 L11.5 -3 M5 0 L7.5 3 M9 0 L11.5 3" fill="none" stroke="#A8CC98" stroke-width="0.56" stroke-linecap="round"/>
+    </g>
+    <g transform="matrix(-0.870349, -0.609425, 0.609425, -0.870349, 31, 75.5)">
+      <path d="M0 0 C4 -5 11 -5.5 16 0 C11 5.5 4 5 0 0 Z" fill="#1E2B24" stroke="#A8CC98" stroke-width="1.04"/>
+      <path d="M0 0 L15 0 M5 0 L7.5 -3 M9 0 L11.5 -3 M5 0 L7.5 3 M9 0 L11.5 3" fill="none" stroke="#A8CC98" stroke-width="0.66" stroke-linecap="round"/>
+    </g>
+    <g transform="matrix(1.02394, -0.716971, 0.716971, 1.02394, 69, 32.5)">
+      <path d="M0 0 C4 -5 11 -5.5 16 0 C11 5.5 4 5 0 0 Z" fill="#1E2B24" stroke="#A8CC98" stroke-width="0.88"/>
+      <path d="M0 0 L15 0 M5 0 L7.5 -3 M9 0 L11.5 -3 M5 0 L7.5 3 M9 0 L11.5 3" fill="none" stroke="#A8CC98" stroke-width="0.56" stroke-linecap="round"/>
+    </g>
+    <path d="M50.0 11.0 C56.0 3.0 64.0 1.0 65.0 7.0 C66.0 12.0 60.0 12.0 60.0 8.0" fill="none" stroke="#A8CC98" stroke-width="1.4" stroke-linecap="round"/>
+    <g transform="matrix(-0.425, -0.736122, 0.736122, -0.425, 50, 11)">
+      <path d="M0 0 C4 -5 11 -5.5 16 0 C11 5.5 4 5 0 0 Z" fill="#1E2B24" stroke="#A8CC98" stroke-width="1.29"/>
+      <path d="M0 0 L15 0 M5 0 L7.5 -3 M9 0 L11.5 -3 M5 0 L7.5 3 M9 0 L11.5 3" fill="none" stroke="#A8CC98" stroke-width="0.82" stroke-linecap="round"/>
+    </g>
+    <g transform="matrix(-0.845723, 0.307818, -0.307818, -0.845723, 48, 142)">
+      <path d="M0 0 C4 -5 11 -5.5 16 0 C11 5.5 4 5 0 0 Z" fill="#1E2B24" stroke="#A8CC98" stroke-width="1.22"/>
+      <path d="M0 0 L15 0 M5 0 L7.5 -3 M9 0 L11.5 -3 M5 0 L7.5 3 M9 0 L11.5 3" fill="none" stroke="#A8CC98" stroke-width="0.78" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
