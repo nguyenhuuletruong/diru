@@ -11,3 +11,5 @@ title: Welcome to DIRU
 - 🌱 [[tags/seed|Seed]]: ý tưởng mới, còn sơ khởi.
 - 🌿 [[tags/sapling|Sapling]]: đang phát triển, được bổ sung và liên kết dần.
 - 🌳 [[tags/evergreen|Evergreen]]: đã hoàn chỉnh, vẫn được cập nhật khi cần.
+
+Ngoài ba giai đoạn trên còn có 💧 [[tags/dewdrop|Dewdrop]]: nhận xét hay khoảnh khắc thoáng qua, không cần lớn thành cây.

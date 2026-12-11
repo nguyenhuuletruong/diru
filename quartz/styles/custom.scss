@@ -121,7 +121,7 @@ h6 {
 }
 
 // Cinzel has no Vietnamese glyphs, so it is only used on headings known to be English:
-// the home page, the seed/sapling/evergreen tag pages, and notes with `cssclasses: [english]`.
+// the home page, the tag pages, and notes with `cssclasses: [english]`.
 body[data-slug="index"] .article-title,
 body[data-slug^="tags/"] .article-title,
 .page-header:has(~ article.english) .article-title,
