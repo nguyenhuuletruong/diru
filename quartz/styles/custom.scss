@@ -199,11 +199,6 @@ footer {
     margin-bottom: 0;
   }
 
-  // show only the DIRU line, not the built-in "Created with Quartz" one
-  > p:not(.footer-message) {
-    display: none;
-  }
-
   ul:empty {
     display: none;
   }
