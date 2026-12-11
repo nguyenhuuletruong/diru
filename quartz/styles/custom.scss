@@ -1,3 +1,153 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// DIRU brand theme. Colours and font loading are set in quartz.config.yaml.
+
+:root {
+  --titleFont: "Cinzel", "EB Garamond", Georgia, serif;
+  --headerFont: "EB Garamond", Georgia, serif;
+  --bodyFont: "EB Garamond", Georgia, serif;
+  --uiFont: "Inter", system-ui, sans-serif;
+
+  --forestNight: #1e2b24;
+  --paper: #f5f2ea;
+  --sprout: #a8cc98;
+  --soil: #7a5233;
+}
+
+:root[saved-theme="dark"] {
+  --soil: #cda47f;
+}
+
+// body text
+body {
+  font-size: 1.1875rem; // 19px
+  line-height: 1.7;
+}
+
+.page article {
+  p,
+  li,
+  blockquote,
+  td {
+    line-height: 1.7;
+  }
+
+  a.internal {
+    line-height: inherit;
+  }
+}
+
+// text wordmark
+.page-title {
+  font-family: var(--titleFont);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+
+  a {
+    color: var(--dark);
+    font-weight: 500;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 500;
+}
+
+// Cinzel has no Vietnamese glyphs, so it is only used on headings known to be English:
+// the home page, the seed/sapling/evergreen tag pages, and notes with `cssclasses: [english]`.
+body[data-slug="index"] .article-title,
+body[data-slug^="tags/"] .article-title,
+.page-header:has(~ article.english) .article-title,
+article.english :is(h1, h2, h3) {
+  font-family: var(--titleFont);
+}
+
+// UI labels, dates, metadata
+.content-meta,
+.breadcrumb-container,
+.note-properties,
+.page-listing .meta,
+.recent-notes .meta,
+.search-button,
+.explorer,
+.toc,
+.graph > h3,
+.backlinks,
+footer {
+  font-family: var(--uiFont);
+  font-size: 0.875rem; // 14px
+}
+
+.explorer,
+.toc,
+.graph,
+.backlinks {
+  h2,
+  h3 {
+    font-family: var(--uiFont);
+    font-size: 0.8125rem; // 13px
+    font-weight: 600;
+    color: var(--soil);
+  }
+
+  a,
+  li,
+  p {
+    font-size: 0.875rem;
+  }
+}
+
+// tag chips
+a.internal.tag-link {
+  font-family: var(--uiFont);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--soil);
+  background-color: color-mix(in srgb, var(--soil) 12%, transparent);
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+}
+
+// footer sits on Forest night in light mode, and is set off by a rule in dark mode
+footer {
+  background-color: var(--forestNight);
+  color: var(--paper);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 2rem;
+  box-sizing: border-box;
+  max-width: 100%;
+  opacity: 1;
+
+  p,
+  li {
+    color: var(--paper);
+  }
+
+  a {
+    color: var(--sprout);
+  }
+
+  ul {
+    margin-bottom: 0;
+  }
+
+  // show only the DIRU line, not the built-in "Created with Quartz" one
+  > p:not(.footer-message) {
+    display: none;
+  }
+
+  ul:empty {
+    display: none;
+  }
+}
+
+:root[saved-theme="dark"] footer {
+  border-top: 1px solid var(--lightgray);
+  border-radius: 0;
+}
