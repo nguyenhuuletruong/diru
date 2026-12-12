@@ -4,6 +4,7 @@
 // Replaces the page-title component (registered in quartz.ts). Colors: styles/custom.scss.
 import { readFileSync } from "node:fs"
 import { pathToRoot } from "../util/path"
+import { protectContent } from "./contentProtection"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 
 const load = (name: string) => {
@@ -43,31 +44,7 @@ const DiruLogo: QuartzComponent = ({ fileData, displayClass }: QuartzComponentPr
   </h2>
 )
 
-// Deterrent against casual copying (not real protection: DevTools, view-source and screenshots
-// still work). Blocks copy/cut/select/context menu/dragging outside form fields, and adds a faint
-// watermark. Styles: styles/custom.scss.
-DiruLogo.afterDOMLoaded = `
-(() => {
-  const editable = (t) => t instanceof Element && !!t.closest("input, textarea, [contenteditable='true']")
-  const block = (e) => { if (!editable(e.target)) e.preventDefault() }
-  for (const type of ["copy", "cut", "contextmenu", "dragstart", "selectstart"]) {
-    document.addEventListener(type, block)
-  }
-  document.addEventListener("keydown", (e) => {
-    if (editable(e.target)) return
-    const k = e.key.toLowerCase()
-    if ((e.ctrlKey || e.metaKey) && ["c", "x", "s", "p", "u", "a"].includes(k)) e.preventDefault()
-  })
-  if (!document.getElementById("diru-watermark")) {
-    const text = "DIRU \u00b7 " + location.hostname
-    const svg = "<svg xmlns='http://www.w3.org/2000/svg' width='320' height='220'><text x='50%' y='50%' font-family='Inter,sans-serif' font-size='16' fill='%23808080' fill-opacity='0.14' text-anchor='middle' transform='rotate(-25 160 110)'>" + text + "</text></svg>"
-    const el = document.createElement("div")
-    el.id = "diru-watermark"
-    el.setAttribute("aria-hidden", "true")
-    el.style.backgroundImage = 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '")'
-    document.body.appendChild(el)
-  }
-})()
-`
+// DiruLogo is on every page, so the copy deterrents (switch in contentProtection.ts) apply site-wide.
+protectContent(DiruLogo)
 
 export default (() => DiruLogo) satisfies QuartzComponentConstructor
