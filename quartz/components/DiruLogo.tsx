@@ -4,7 +4,6 @@
 // Replaces the page-title component (registered in quartz.ts). Colors: styles/custom.scss.
 import { readFileSync } from "node:fs"
 import { pathToRoot } from "../util/path"
-import { protectContent } from "./contentProtection"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 
 const load = (name: string) => {
@@ -43,8 +42,5 @@ const DiruLogo: QuartzComponent = ({ fileData, displayClass }: QuartzComponentPr
     </a>
   </h2>
 )
-
-// DiruLogo is on every page, so the copy deterrents (switch in contentProtection.ts) apply site-wide.
-protectContent(DiruLogo)
 
 export default (() => DiruLogo) satisfies QuartzComponentConstructor
