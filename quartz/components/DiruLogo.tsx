@@ -22,6 +22,33 @@ const symbol = load("diru-symbol-light.svg")
 
 const LanguageSwitch = LanguageSwitchConstructor()
 
+// The seal inside its home link. Also used by the 404 page, which has no sidebar.
+export const DiruMark = ({ href }: { href: string }) => (
+  <h2 class="page-title">
+    <a href={href} aria-label="DIRU">
+      <svg
+        class="diru-seal"
+        viewBox={seal.viewBox}
+        // sized here too, so a missing or outdated stylesheet cannot blow it up
+        width="180"
+        height="180"
+        aria-hidden="true"
+        dangerouslySetInnerHTML={{ __html: seal.body }}
+      />
+      <svg
+        class="diru-symbol"
+        // hidden here too, so a missing or cached older stylesheet never shows it beside the seal
+        style="display: none"
+        viewBox={symbol.viewBox}
+        width="24"
+        height="46"
+        aria-hidden="true"
+        dangerouslySetInnerHTML={{ __html: symbol.body }}
+      />
+    </a>
+  </h2>
+)
+
 const DiruLogo: QuartzComponent = (props: QuartzComponentProps) => {
   const { fileData, displayClass } = props
   // the logo leads to the home page of the language being read
@@ -30,29 +57,7 @@ const DiruLogo: QuartzComponent = (props: QuartzComponentProps) => {
   const home = lang === "vi" ? pathToRoot(slug) : resolveRelative(slug, homeSlug(lang) as FullSlug)
   return (
     <div class={`${displayClass ?? ""} diru-brand`}>
-      <h2 class="page-title">
-        <a href={home} aria-label="DIRU">
-          <svg
-            class="diru-seal"
-            viewBox={seal.viewBox}
-            // sized here too, so a missing or outdated stylesheet cannot blow it up
-            width="180"
-            height="180"
-            aria-hidden="true"
-            dangerouslySetInnerHTML={{ __html: seal.body }}
-          />
-          <svg
-            class="diru-symbol"
-            // hidden here too, so a missing or cached older stylesheet never shows it beside the seal
-            style="display: none"
-            viewBox={symbol.viewBox}
-            width="24"
-            height="46"
-            aria-hidden="true"
-            dangerouslySetInnerHTML={{ __html: symbol.body }}
-          />
-        </a>
-      </h2>
+      <DiruMark href={home} />
       <LanguageSwitch {...props} />
     </div>
   )

@@ -169,6 +169,79 @@ body {
   }
 }
 
+// 404 page (quartz/components/pages/404.tsx): English first, then Vietnamese
+.not-found {
+  max-width: 34rem;
+  margin: 3rem auto 2rem;
+  padding: 0 1.5rem;
+  text-align: center;
+
+  .page-title {
+    margin: 0 0 1rem;
+  }
+
+  .not-found-code {
+    font-family: var(--titleFont);
+    font-size: 3.5rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 1.1;
+    color: var(--secondary);
+    margin: 0 0 1.25rem;
+  }
+
+  .not-found-block + .not-found-block {
+    margin-top: 1.75rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--lightgray);
+  }
+
+  .not-found-msg {
+    font-size: 1.25rem;
+    margin: 0 0 0.4rem;
+  }
+
+  .not-found-hint {
+    color: var(--gray);
+    margin: 0 0 1rem;
+  }
+
+  .not-found-home {
+    display: inline-block;
+    padding: 0.45rem 1.2rem;
+    border-radius: 999px;
+    border: 1px solid var(--secondary);
+    color: var(--secondary);
+    font-family: var(--uiFont);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      opacity 0.2s ease;
+
+    &:hover {
+      background: var(--secondary);
+      color: var(--light);
+    }
+
+    &.primary {
+      background: var(--secondary);
+      color: var(--light);
+
+      &:hover {
+        opacity: 0.85;
+      }
+    }
+  }
+
+  // an address under /en/ only gets the English block
+  &.only-en .not-found-block[lang="vi"] {
+    display: none;
+  }
+}
+
 h1,
 h2,
 h3,
