@@ -5,7 +5,8 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 
 const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
   const url = new URL(`https://${cfg.baseUrl ?? "example.com"}`)
-  const baseDir = ctx.argv.serve ? `${siteBasePath(ctx.argv)}/` : url.pathname
+  // always ends with a slash: baseUrl's path is "/diru" on the live site
+  const baseDir = `${(ctx.argv.serve ? siteBasePath(ctx.argv) : url.pathname).replace(/\/$/, "")}/`
 
   return (
     <article class="popover-hint not-found">
