@@ -8,7 +8,7 @@ aliases:
 ---
 Hi guys,
 
-Here is the recap what I understand when join the class 1 of the course ""# CS 329Z Engineering AI Agents"" which is created and opened by Stanford University
+Here are the recaps of what I understood when joined the course "CS 329Z Engineering AI Agents", which is taught by Stanford University
 
 %%
 English tutor review: intro paragraph (original kept above).
