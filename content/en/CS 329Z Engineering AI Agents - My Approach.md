@@ -3,7 +3,6 @@ tags:
   - seed
   - product
   - CS-329Z
-related:
 ---
 
 **Watch:** [video](https://youtu.be/DGI4vucR71w) · [slides](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)
