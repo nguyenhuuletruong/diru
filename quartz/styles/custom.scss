@@ -111,6 +111,64 @@ body {
   }
 }
 
+// VI | EN switch under the logo (quartz/components/LanguageSwitch.tsx)
+.diru-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+
+  .page-title {
+    width: 100%;
+  }
+}
+
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--uiFont);
+  font-size: 0.8125rem; // 13px
+  font-weight: 500;
+  letter-spacing: 0.08em;
+
+  a {
+    color: var(--gray);
+    text-decoration: none;
+    padding: 0.1rem 0.15rem;
+    border-bottom: 1.5px solid transparent;
+    transition:
+      color 0.2s ease,
+      border-color 0.2s ease;
+
+    &:hover {
+      color: var(--secondary);
+    }
+
+    &.active {
+      color: var(--secondary);
+      border-bottom-color: var(--secondary);
+      pointer-events: none;
+    }
+  }
+
+  .lang-sep {
+    color: var(--lightgray);
+  }
+}
+
+// narrow screens: the logo is just the vine "I", so the switch sits beside it
+@media all and (max-width: 800px) {
+  .diru-brand {
+    flex-direction: row;
+    gap: 0.75rem;
+
+    .page-title {
+      width: auto;
+    }
+  }
+}
+
 h1,
 h2,
 h3,
@@ -121,9 +179,11 @@ h6 {
 }
 
 // Cinzel has no Vietnamese glyphs, so it is only used on headings known to be English:
-// the home page, the tag pages, and notes with `cssclasses: [english]`.
+// the home page, the tag pages, everything under `en/`, and notes with `cssclasses: [english]`.
 body[data-slug="index"] .article-title,
 body[data-slug^="tags/"] .article-title,
+body[data-slug="en"] .article-title,
+body[data-slug^="en/"] .article-title,
 .page-header:has(~ article.english) .article-title,
 article.english :is(h1, h2, h3) {
   font-family: var(--titleFont);
