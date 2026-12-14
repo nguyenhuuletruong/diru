@@ -1,7 +1,6 @@
 ---
 title: Product
 lang: en
-draft: true
 ---
 
 🧭 The theory of making products: project management, analysis, AI and ways of thinking.

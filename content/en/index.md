@@ -1,7 +1,6 @@
 ---
 title: Welcome to DIRU
 lang: en
-draft: true
 ---
 
 _English translation of the Vietnamese letter, which is the original. [[index|Đọc bản gốc tiếng Việt]]._
