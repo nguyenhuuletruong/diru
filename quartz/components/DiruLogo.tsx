@@ -54,7 +54,7 @@ const DiruLogo: QuartzComponent = (props: QuartzComponentProps) => {
   // the logo leads to the home page of the language being read
   const slug = fileData.slug as FullSlug
   const lang = slugLang(slug, fileData.frontmatter?.lang)
-  const home = lang === "vi" ? pathToRoot(slug) : resolveRelative(slug, homeSlug(lang) as FullSlug)
+  const home = lang === "en" ? pathToRoot(slug) : resolveRelative(slug, homeSlug(lang) as FullSlug)
   return (
     <div class={`${displayClass ?? ""} diru-brand`}>
       <DiruMark href={home} />

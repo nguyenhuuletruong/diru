@@ -1,5 +1,8 @@
 ---
 title: Sapling
+lang: en
+aliases:
+  - en/tags/sapling
 ---
 
-🌿 Ghi chú đang lớn. Nội dung đã có hình hài, đang được bổ sung, liên kết và chỉnh sửa dần.
+🌿 A note that is growing. It has taken shape, and I'm adding to it, linking it and revising it bit by bit.

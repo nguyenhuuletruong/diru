@@ -1,5 +1,8 @@
 ---
 title: Product
+lang: en
+aliases:
+  - en/tags/product
 ---
 
-🧭 Lý thuyết về làm sản phẩm: quản lý dự án, phân tích, AI và những khung tư duy.
+🧭 The theory of making products: project management, analysis, AI and ways of thinking.

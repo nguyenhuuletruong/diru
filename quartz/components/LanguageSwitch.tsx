@@ -1,4 +1,4 @@
-// VI | EN switch. Goes to the same page in the other language when it exists, else to that
+// EN | VI switch. Goes to the same page in the other language when it exists, else to that
 // language's home page. Pairing is by path (see util/siteLang.ts). Styles: styles/custom.scss.
 import { FullSlug, resolveRelative } from "../util/path"
 import {
@@ -16,8 +16,9 @@ const LanguageSwitch: QuartzComponent = ({ fileData, allFiles }: QuartzComponent
   const current = slugLang(slug, fileData.frontmatter?.lang)
   const twin = existingCounterpart(slug, allFiles)
 
-  // no English pages published yet (or they are all drafts): nothing to switch to
-  if (!allFiles.some((file) => file.slug === homeSlug("en"))) return null
+  // the other language has no home page yet (or its pages are all drafts): nothing to switch to
+  const other: SiteLang = current === "vi" ? "en" : "vi"
+  if (!allFiles.some((file) => file.slug === homeSlug(other))) return null
 
   const targetFor = (lang: SiteLang): FullSlug =>
     (lang === current ? slug : (twin ?? homeSlug(lang))) as FullSlug

@@ -1,6 +1,8 @@
 ---
 title: Chain of Hindsight
 tags: [seed]
+aliases:
+  - chain-of-hindsight
 ---
 
 Ghi chú mẫu để bản vẽ có chỗ trỏ tới.

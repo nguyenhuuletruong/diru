@@ -42,7 +42,8 @@ export default (() => {
       fileData.relativePath !== undefined &&
       fileData.slug !== "index" &&
       !fileData.slug!.endsWith("/index") &&
-      !fileData.slug!.startsWith("tags/")
+      !fileData.slug!.startsWith("tags/") &&
+      !fileData.slug!.startsWith("vi/tags/")
     // Real dates only: a date no source gave is the build time (see util/dates), and an
     // invalid `published:` gives none.
     const published = isArticle ? realDate(fileData, "published")?.toISOString() : undefined
@@ -120,6 +121,12 @@ export default (() => {
               <>
                 <link rel="alternate" hreflang={pageLang} href={pageUrl} />
                 <link rel="alternate" hreflang={pageLang === "vi" ? "en" : "vi"} href={twinUrl} />
+                {/* English is the default language: the root version of the page */}
+                <link
+                  rel="alternate"
+                  hreflang="x-default"
+                  href={pageLang === "en" ? pageUrl : twinUrl}
+                />
               </>
             )}
           </>

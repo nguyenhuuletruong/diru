@@ -9,7 +9,7 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
 
   return (
     <article class="popover-hint not-found">
-      <DiruMark href={`${baseDir}en/`} />
+      <DiruMark href={baseDir} />
       <h1 class="not-found-code">404</h1>
       {/* a missing page has no language to go by, so it says it in both, English first */}
       <section class="not-found-block" lang="en">
@@ -17,7 +17,7 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
         <p class="not-found-hint">
           It may have been renamed or moved. Try the home page and look for it there.
         </p>
-        <a class="not-found-home primary" href={`${baseDir}en/`}>
+        <a class="not-found-home primary" href={baseDir}>
           {i18n("en-US").pages.error.home}
         </a>
       </section>
@@ -26,7 +26,7 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
         <p class="not-found-hint">
           Có thể mình đã đổi tên hoặc dời nó đi. Bạn thử về trang chủ rồi tìm lại nhé.
         </p>
-        <a class="not-found-home" href={baseDir}>
+        <a class="not-found-home" href={`${baseDir}vi/`}>
           {i18n("vi-VN").pages.error.home}
         </a>
       </section>
@@ -46,9 +46,9 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
             if (pathname.startsWith("/")) {
               pathname = pathname.slice(1);
             }
-            if (pathname === "en" || pathname.startsWith("en/")) {
-              document.documentElement.lang = "en";
-              article.classList.add("only-en");
+            if (pathname === "vi" || pathname.startsWith("vi/")) {
+              document.documentElement.lang = "vi";
+              article.classList.add("only-vi");
             }
           })();
           `,

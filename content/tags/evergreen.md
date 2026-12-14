@@ -1,5 +1,8 @@
 ---
 title: Evergreen
+lang: en
+aliases:
+  - en/tags/evergreen
 ---
 
-🌳 Ghi chú đã trưởng thành. Nội dung hoàn chỉnh, ổn định và được cập nhật khi cần.
+🌳 A mature note. It is complete and stable, and I update it when needed.

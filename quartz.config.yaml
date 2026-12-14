@@ -6,9 +6,9 @@ configuration:
   enablePopovers: true
   analytics:
     provider: plausible
-  # Vietnamese is the primary language. Pages under content/en/ switch to en-US when rendered
+  # English is the default language. Pages under content/vi/ render in vi-VN
   # (quartz/util/siteLang.ts), so this is the language of every page outside that folder.
-  locale: vi-VN
+  locale: en-US
   baseUrl: nguyenhuuletruong.github.io/diru
   ignorePatterns:
     - private
@@ -255,7 +255,6 @@ plugins:
       includedProperties:
         - description
         - tags
-        - aliases
       excludedProperties: []
       hidePropertiesView: false
     order: 5

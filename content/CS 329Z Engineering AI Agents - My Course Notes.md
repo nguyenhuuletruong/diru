@@ -3,6 +3,8 @@ tags:
   - seed
   - product
   - CS-329Z
+aliases:
+  - en/cs-329z-engineering-ai-agents---my-course-notes
 ---
 
 **Watch:** [video](https://youtu.be/DGI4vucR71w) · [slides](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)

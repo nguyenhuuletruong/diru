@@ -1,5 +1,8 @@
 ---
 title: Seed
+lang: en
+aliases:
+  - en/tags/seed
 ---
 
-🌱 Ý tưởng mới nảy mầm. Ghi chú còn sơ khởi, ngắn, chưa chắc chắn và cần được phát triển thêm.
+🌱 A new idea just sprouting. The note is rough, short and uncertain, and needs more work.

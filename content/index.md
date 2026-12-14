@@ -1,26 +1,32 @@
 ---
 title: Welcome to DIRU
+lang: en
+aliases:
+  - en
+  - en/index
 ---
 
-Chào bạn,
+_English translation of the Vietnamese letter, which is the original. [[vi/index|Đọc bản gốc tiếng Việt]]._
 
-Mình là Trường - người chăm vườn DIRU
+Hello,
 
-Dù là lần đầu bạn ghé hay chúng ta đã biết nhau từ trước mình cũng gởi lời cảm ơn bạn đã ghé thăm khu vườn.
+I'm Trường, the one who tends the DIRU garden.
 
-DIRU là viết tắt của "Do I Really Understand...", tức là "Mình đã thực sự hiểu...điều đó"; nó luôn là câu hỏi phản tư của bản thân khi mình gặp một kiến thức, một vấn đề cần xử lý. Theo năm tháng, trước mình muốn tích luỹ cho bản thân để có cơ hội nghiệm lại, sau mình muốn chia sẻ để nếu có thể biết đâu sẽ có một góc nhìn khác cho vấn đề mình, hoặc một mở rộng hơn cho kiến thức mình chắt lượm được từ bạn.
+Whether this is your first visit or we already know each other, thank you for stopping by the garden.
 
-Cũng như các khu vườn, ghi chú của mình sẽ trải qua 3 giai đoạn:
+DIRU stands for "Do I Really Understand...", which in Vietnamese reads "Mình đã thực sự hiểu... điều đó"; it is always the question I ask myself when I meet a piece of knowledge, or a problem I have to deal with. That is also why I made DIRU: at first I wanted to gather things for myself, so I would have a chance to go back and test what I understood, and later I wanted to share them, so that, if it happens, you might bring another angle on how I handle a problem, or widen the knowledge I have picked up... from you.
 
-- 🌱 [[tags/seed|Seed]]: hạt vừa gieo. Mình mới nghĩ ra, chưa chắc, có khi còn sai, nhưng mình muốn giữ lại để còn quay về xem.
-- 🌿 [[tags/sapling|Sapling]]: cây non đang lớn. Ý chính đã có, mình đang bổ sung, nối nó với những điều khác và sửa dần.
-- 🌳 [[tags/evergreen|Evergreen]]: cây đã đủ chín. Mình tin vào điều nó nói, và vẫn quay lại chăm khi mình nghĩ khác đi.
+Like any garden, my notes will go through 3 stages:
 
-Và đôi khi nó sẽ là [[tags/dewdrop|dewdrop]] 💧: một nhận xét, một khoảnh khắc thoáng qua. Không phải hạt giống chờ lớn, cũng không cần thành cây. Nó đẹp ở chỗ ngắn ngủi.
+- 🌱 [[tags/seed|Seed]]: a seed just sown. I only just thought of it, I'm not sure, it may even be wrong, but I want to keep it so I can come back to it.
+- 🌿 [[tags/sapling|Sapling]]: a young plant, still growing. The main idea is there, and I'm adding to it, connecting it to other things and fixing it bit by bit.
+- 🌳 [[tags/evergreen|Evergreen]]: a plant that has ripened. I believe what it says, and I still come back to tend it when I start to think differently.
 
-Ngoài độ chín, mình còn chia khu vườn thành hai luống theo chủ đề:
+And sometimes it will be a 💧 [[tags/dewdrop|dewdrop]]: a remark, a passing moment. Not a seed waiting to grow, and it doesn't need to become a tree. Its beauty is that it is brief.
 
-- 🧭 [[tags/product|Product]]: phần lý thuyết, khá rộng, từ quản lý dự án, phân tích, AI đến những khung tư duy.
-- 🛠 [[tags/craft|Craft]]: phần thực hành, những mẩu chuyện về cách mình thật sự làm việc.
+Besides maturity, I also divide the garden into two beds by topic:
 
-Giờ thì mời bạn đi dạo một vòng.
+- 🧭 [[tags/product|Product]]: the theory side, fairly broad, from project management and analysis to AI and ways of thinking.
+- 🛠 [[tags/craft|Craft]]: the practice side, little stories about how I actually work.
+
+Now, please take a walk around.

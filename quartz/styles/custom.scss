@@ -236,8 +236,8 @@ body {
     }
   }
 
-  // an address under /en/ only gets the English block
-  &.only-en .not-found-block[lang="vi"] {
+  // an address under /vi/ only gets the Vietnamese block
+  &.only-vi .not-found-block[lang="en"] {
     display: none;
   }
 }
@@ -251,12 +251,12 @@ h6 {
   font-weight: 500;
 }
 
-// Cinzel has no Vietnamese glyphs, so it is only used on headings known to be English:
-// the home page, the tag pages, everything under `en/`, and notes with `cssclasses: [english]`.
-body[data-slug="index"] .article-title,
-body[data-slug^="tags/"] .article-title,
-body[data-slug="en"] .article-title,
-body[data-slug^="en/"] .article-title,
+// Cinzel has no Vietnamese glyphs, so it is only used on headings known to be English: every
+// page outside `vi/`, the English-titled Vietnamese home and tag pages, and notes with
+// `cssclasses: [english]`.
+body:not([data-slug="vi"], [data-slug^="vi/"]) .article-title,
+body[data-slug="vi/index"] .article-title,
+body[data-slug^="vi/tags/"] .article-title,
 .page-header:has(~ article.english) .article-title,
 article.english :is(h1, h2, h3) {
   font-family: var(--titleFont);

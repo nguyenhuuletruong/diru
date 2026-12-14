@@ -1,5 +1,8 @@
 ---
 title: Craft
+lang: en
+aliases:
+  - en/tags/craft
 ---
 
-🛠 Thực hành và chuyện nghề: những mẩu chuyện về cách mình thật sự làm việc.
+🛠 Practice and stories from the trade: little stories about how I actually work.
