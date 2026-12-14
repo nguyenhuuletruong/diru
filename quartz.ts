@@ -19,7 +19,14 @@ ExternalPlugin.Explorer({
     return english ? top === "en" : top !== "en"
   },
   mapFn: (node) => {
-    if (node.isFolder && node.slugSegments?.join("/") === "en") node.displayName = "English"
+    // Reading English: show the notes of en/ directly under the explorer, without an "en" folder.
+    if (node.slugSegments?.length === 0) {
+      const reading = document.body?.dataset?.slug ?? ""
+      if (reading === "en" || reading.startsWith("en/")) {
+        const en = node.children.find((child) => child.slugSegments?.join("/") === "en")
+        if (en) node.children = en.children
+      }
+    }
     return node
   },
 })
