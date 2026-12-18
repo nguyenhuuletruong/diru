@@ -6,15 +6,13 @@ aliases:
   - en/index
 ---
 
-_English translation of the Vietnamese letter, which is the original. [[vi/index|Đọc bản gốc tiếng Việt]]._
-
 Hello,
 
 I'm Trường, the one who tends the DIRU garden.
 
 Whether this is your first visit or we already know each other, thank you for stopping by the garden.
 
-DIRU stands for "Do I Really Understand...", which in Vietnamese reads "Mình đã thực sự hiểu... điều đó"; it is always the question I ask myself when I meet a piece of knowledge, or a problem I have to deal with. That is also why I made DIRU: at first I wanted to gather things for myself, so I would have a chance to go back and test what I understood, and later I wanted to share them, so that, if it happens, you might bring another angle on how I handle a problem, or widen the knowledge I have picked up... from you.
+DIRU stands for "Do I Really Understand..."; it is always the question I ask myself when I meet a piece of knowledge, or a problem I have to deal with. That is also why I made DIRU: at first I wanted to gather things for myself, so I would have a chance to go back and test what I understood, and later I wanted to share them, so that, if it happens, you might bring another angle on how I handle a problem, or widen the knowledge I have picked up... from you.
 
 Like any garden, my notes will go through 3 stages:
 

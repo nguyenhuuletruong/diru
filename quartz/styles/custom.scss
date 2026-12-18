@@ -111,7 +111,6 @@ body {
   }
 }
 
-// VI | EN switch under the logo (quartz/components/LanguageSwitch.tsx)
 .diru-brand {
   display: flex;
   flex-direction: column;
@@ -120,40 +119,6 @@ body {
 
   .page-title {
     width: 100%;
-  }
-}
-
-.lang-switch {
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
-  font-family: var(--uiFont);
-  font-size: 0.8125rem; // 13px
-  font-weight: 500;
-  letter-spacing: 0.08em;
-
-  a {
-    color: var(--gray);
-    text-decoration: none;
-    padding: 0.1rem 0.15rem;
-    border-bottom: 1.5px solid transparent;
-    transition:
-      color 0.2s ease,
-      border-color 0.2s ease;
-
-    &:hover {
-      color: var(--secondary);
-    }
-
-    &.active {
-      color: var(--secondary);
-      border-bottom-color: var(--secondary);
-      pointer-events: none;
-    }
-  }
-
-  .lang-sep {
-    color: var(--lightgray);
   }
 }
 
@@ -169,7 +134,7 @@ body {
   }
 }
 
-// 404 page (quartz/components/pages/404.tsx): English first, then Vietnamese
+// 404 page (quartz/components/pages/404.tsx)
 .not-found {
   max-width: 34rem;
   margin: 3rem auto 2rem;
@@ -188,12 +153,6 @@ body {
     line-height: 1.1;
     color: var(--secondary);
     margin: 0 0 1.25rem;
-  }
-
-  .not-found-block + .not-found-block {
-    margin-top: 1.75rem;
-    padding-top: 1.75rem;
-    border-top: 1px solid var(--lightgray);
   }
 
   .not-found-msg {
@@ -235,11 +194,6 @@ body {
       }
     }
   }
-
-  // an address under /vi/ only gets the Vietnamese block
-  &.only-vi .not-found-block[lang="en"] {
-    display: none;
-  }
 }
 
 h1,
@@ -251,12 +205,9 @@ h6 {
   font-weight: 500;
 }
 
-// Cinzel has no Vietnamese glyphs, so it is only used on headings known to be English: every
-// page outside `vi/`, the English-titled Vietnamese home and tag pages, and notes with
-// `cssclasses: [english]`.
-body:not([data-slug="vi"], [data-slug^="vi/"]) .article-title,
-body[data-slug="vi/index"] .article-title,
-body[data-slug^="vi/tags/"] .article-title,
+// Cinzel is used for article titles and for headings known to be English (notes with
+// `cssclasses: [english]`).
+.article-title,
 .page-header:has(~ article.english) .article-title,
 article.english :is(h1, h2, h3) {
   font-family: var(--titleFont);

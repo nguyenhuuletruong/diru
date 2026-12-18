@@ -15,7 +15,6 @@ import ru from "./locales/ru-RU"
 import ko from "./locales/ko-KR"
 import zh from "./locales/zh-CN"
 import zhTw from "./locales/zh-TW"
-import vi from "./locales/vi-VN"
 import pt from "./locales/pt-BR"
 import hu from "./locales/hu-HU"
 import fa from "./locales/fa-IR"
@@ -68,7 +67,6 @@ export const TRANSLATIONS = {
   "ko-KR": ko,
   "zh-CN": zh,
   "zh-TW": zhTw,
-  "vi-VN": vi,
   "pt-BR": pt,
   "hu-HU": hu,
   "fa-IR": fa,
