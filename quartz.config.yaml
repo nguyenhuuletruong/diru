@@ -6,8 +6,6 @@ configuration:
   enablePopovers: true
   analytics:
     provider: plausible
-  # English is the default language. Pages under content/vi/ render in vi-VN
-  # (quartz/util/siteLang.ts), so this is the language of every page outside that folder.
   locale: en-US
   baseUrl: nguyenhuuletruong.github.io/diru
   ignorePatterns:

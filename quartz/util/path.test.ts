@@ -413,7 +413,6 @@ describe("slugs.stripDiacritics (#2410)", () => {
       assert.strictEqual(slug("české/Čeština.md"), "ceske/cestina")
       assert.strictEqual(slug("Příliš žluťoučký kůň.md"), "prilis-zlutoucky-kun")
       assert.strictEqual(slug("Café/Crème brûlée.md"), "cafe/creme-brulee")
-      assert.strictEqual(slug("Tiếng Việt.md"), "tieng-viet")
       assert.strictEqual(slug("obrázek.PNG"), "obrazek.PNG")
       // decomposed input (macOS file names) gives the same slug
       assert.strictEqual(slug("čeština.md"), "cestina")

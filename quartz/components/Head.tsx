@@ -5,7 +5,6 @@ import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
 import { realDate } from "../util/dates"
-import { LANG_LOCALE, existingCounterpart, slugLang } from "../util/siteLang"
 
 export default (() => {
   const Head: QuartzComponent = ({
@@ -42,8 +41,7 @@ export default (() => {
       fileData.relativePath !== undefined &&
       fileData.slug !== "index" &&
       !fileData.slug!.endsWith("/index") &&
-      !fileData.slug!.startsWith("tags/") &&
-      !fileData.slug!.startsWith("vi/tags/")
+      !fileData.slug!.startsWith("tags/")
     // Real dates only: a date no source gave is the build time (see util/dates), and an
     // invalid `published:` gives none.
     const published = isArticle ? realDate(fileData, "published")?.toISOString() : undefined
@@ -53,13 +51,6 @@ export default (() => {
     // the Fonts plugin (configuration.fonts, on by default) loads the fonts itself
     const fontsPluginOn = ctx.cfg.plugins.emitters.some((e) => e.name === "Fonts")
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
-
-    // Two-language site: tell search engines about the page's twin in the other language.
-    const pageLang = slugLang(fileData.slug, fileData.frontmatter?.lang)
-    const twinSlug = isNotFound ? undefined : existingCounterpart(fileData.slug!, allFiles)
-    const twinUrl = twinSlug
-      ? joinSegments(url.toString(), encodeURI(simplifySlug(twinSlug as FullSlug)))
-      : undefined
 
     const coreStylesheet = css[0]?.content
     const coreScript = js.find(
@@ -88,7 +79,7 @@ export default (() => {
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         <meta property="og:site_name" content={cfg.pageTitle} />
-        <meta property="og:locale" content={LANG_LOCALE[pageLang].replace("-", "_")} />
+        <meta property="og:locale" content="en_US" />
         <meta property="og:title" content={title} />
         <meta property="og:type" content={isArticle ? "article" : "website"} />
         {published && <meta property="article:published_time" content={published} />}
@@ -117,18 +108,6 @@ export default (() => {
             <meta property="og:url" content={pageUrl}></meta>
             <meta property="twitter:url" content={pageUrl}></meta>
             {!isNotFound && <link rel="canonical" href={pageUrl} />}
-            {twinUrl && (
-              <>
-                <link rel="alternate" hreflang={pageLang} href={pageUrl} />
-                <link rel="alternate" hreflang={pageLang === "vi" ? "en" : "vi"} href={twinUrl} />
-                {/* English is the default language: the root version of the page */}
-                <link
-                  rel="alternate"
-                  hreflang="x-default"
-                  href={pageLang === "en" ? pageUrl : twinUrl}
-                />
-              </>
-            )}
           </>
         )}
 

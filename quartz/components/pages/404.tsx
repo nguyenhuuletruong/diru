@@ -12,7 +12,6 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
     <article class="popover-hint not-found">
       <DiruMark href={baseDir} />
       <h1 class="not-found-code">404</h1>
-      {/* a missing page has no language to go by, so it says it in both, English first */}
       <section class="not-found-block" lang="en">
         <p class="not-found-msg">{i18n("en-US").pages.error.notFound}</p>
         <p class="not-found-hint">
@@ -22,39 +21,6 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
           {i18n("en-US").pages.error.home}
         </a>
       </section>
-      <section class="not-found-block" lang="vi">
-        <p class="not-found-msg">{i18n("vi-VN").pages.error.notFound}</p>
-        <p class="not-found-hint">
-          Có thể mình đã đổi tên hoặc dời nó đi. Bạn thử về trang chủ rồi tìm lại nhé.
-        </p>
-        <a class="not-found-home" href={`${baseDir}vi/`}>
-          {i18n("vi-VN").pages.error.home}
-        </a>
-      </section>
-      <script
-        dangerouslySetInnerHTML={{
-          __html: `
-          (function () {
-            var article = document.currentScript.parentElement;
-            var basePath = document.body.dataset.basepath || "";
-            if (basePath.endsWith("/")) {
-              basePath = basePath.slice(0, -1);
-            }
-            var pathname = window.location.pathname;
-            if (basePath && pathname.startsWith(basePath)) {
-              pathname = pathname.slice(basePath.length);
-            }
-            if (pathname.startsWith("/")) {
-              pathname = pathname.slice(1);
-            }
-            if (pathname === "vi" || pathname.startsWith("vi/")) {
-              document.documentElement.lang = "vi";
-              article.classList.add("only-vi");
-            }
-          })();
-          `,
-        }}
-      />
       <script
         dangerouslySetInnerHTML={{
           __html: `

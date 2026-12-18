@@ -19,7 +19,6 @@ import { clone } from "../util/clone"
 import { Root, Element, ElementContent } from "hast"
 import { GlobalConfiguration, SidebarModes } from "../cfg"
 import { i18n } from "../i18n"
-import { LANG_LOCALE, slugLang } from "../util/siteLang"
 import { styleText } from "util"
 import { resolveFrame } from "./frames"
 import type { PageTreeTransforms, TreeTransform } from "../plugins/types"
@@ -432,10 +431,6 @@ export function renderPage(
   pageResources: StaticResources,
   transforms?: TreeTransform[] | PageTreeTransforms,
 ): string {
-  // Two-language site: each page renders its interface (search, table of contents, dates...)
-  // in its own language, whatever the site-wide default locale is.
-  const siteLang = slugLang(slug, componentData.fileData.frontmatter?.lang)
-  cfg = { ...cfg, locale: LANG_LOCALE[siteLang] }
   componentData = { ...componentData, cfg }
 
   const root = transformPageContent(cfg, slug, componentData, transforms)
@@ -458,7 +453,7 @@ export function renderPage(
   const Body = BodyConstructor()
   const frame = resolveFrame(frameName)
 
-  const lang = siteLang
+  const lang = "en"
   const direction = i18n(cfg.locale).direction ?? "ltr"
   // Under --serve the dev server serves the site below --baseDir (not baseUrl's path)
   const basePath = siteBasePath(componentData.ctx.argv, cfg.baseUrl)
