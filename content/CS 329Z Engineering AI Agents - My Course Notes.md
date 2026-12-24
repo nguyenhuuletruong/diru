@@ -41,11 +41,11 @@ Why: "these section" must be plural. "keep ... to" is not idiomatic; "organize i
 %%
 
 Beside the CS 329Z, here are the books I use during the course:
-- Build an AI Agent (From Scratch), Hur & Song, Manning 2026 (now shorten as BAA)
-- Foundations of Large Language Models, Xiao & Zhu, 2025 (now shorten as FLLM)
-- Google "Agents" whitepaper, Wiesinger et al., 2024 (now shorten as GAW)
-- Designing Multi-Agent Systems, Victor Dibia, 2025 (now shorten as DMAS)
-- AI Product Management, Aman Khan, O’Reilly 2026 (early release) (now shorten as AIPM)
+- [[Build an AI Agent (From Scratch), Hur & Song, Manning 2026 (now shorten as BAA)]]
+- [[Foundations of Large Language Models, Xiao & Zhu, 2025 (now shorten as FLLM)]]
+- [[Google "Agents" whitepaper, Wiesinger et al., 2024 (now shorten as GAW)]]
+- [[Designing Multi-Agent Systems, Victor Dibia, 2025 (now shorten as DMAS)]]
+- [[AI Product Management, Aman Khan, O’Reilly 2026 (early release) (now shorten as AIPM)]]
 
 %%
 English tutor review: the book list (original kept above).
