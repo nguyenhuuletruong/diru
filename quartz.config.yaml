@@ -217,10 +217,17 @@ plugins:
       priority: 5
       condition: not-index
   - source: "@quartz-community/comments"
+    # Turn on after GitHub Discussions is enabled, the giscus app is installed,
+    # and categoryId is filled in from https://giscus.app. See docs/features/comments.md.
     enabled: false
     options:
       provider: giscus
-      options: {}
+      options:
+        repo: nguyenhuuletruong/diru
+        repoId: R_kgDOWPPNUw
+        category: Announcements
+        categoryId: "" # TODO: paste from giscus.app
+        lang: en
     layout:
       position: afterBody
       priority: 10
