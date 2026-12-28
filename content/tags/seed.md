@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 title: Seed
 lang: en
 aliases:
