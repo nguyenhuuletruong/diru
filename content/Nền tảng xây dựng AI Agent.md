@@ -12,8 +12,8 @@ Nguồn tham khảo:
 - Khoá học:
 	- CS 329Z: Engineering AI Agents của Stanford.
 - Sách: 
-	- [[Build an AI Agent (From Scratch), Hur & Song, Manning 2026 (now shorten as BAA)|Build an AI Agent (From Scratch), Hur & Song, Manning 2026]] (viết tắt: BAA)
-	- [[Foundations of Large Language Models, Xiao & Zhu, 2025 (now shorten as FLLM)|Foundations of Large Language Models, Xiao & Zhu, 2025]] (viết tắt: FLLM)
+	- [Build an AI Agent (From Scratch), Hur & Song, Manning 2026](https://www.amazon.com/Build-Agent-Scratch-Jungjun-Hur/dp/1633434613) (viết tắt: BAA)
+	- [Foundations of Large Language Models, Xiao & Zhu, 2025](https://arxiv.org/pdf/2501.09223) (viết tắt: FLLM)
 	- [[Designing Multi-Agent Systems, Victor Dibia, 2025 (now shorten as DMAS)|Designing Multi-Agent Systems, Victor Dibia, 2025]] (viết tắt: DMAS)
 - Handbook:
 	- [[Google "Agents" whitepaper, Wiesinger et al., 2024 (now shorten as GAW)|Google "Agents" whitepaper, Wiesinger et al., 2024]] (viết tắt: GAW)
