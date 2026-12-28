@@ -1,3 +1,6 @@
+---
+publish: true
+---
 # Learning Objective:
 Decide how to divide capabilities across MCP servers, based on domain boundaries, context cost, execution environment, security and connection lifecycle.
 

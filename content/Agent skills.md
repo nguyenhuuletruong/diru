@@ -1,3 +1,6 @@
+---
+publish: true
+---
 # Learning Objective:
 Explain why agent skills exist, how progressive disclosure keeps the prompt small, how a skill is packaged, and how skills fit into a three-tier tool hierarchy.
 
