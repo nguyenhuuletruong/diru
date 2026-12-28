@@ -14,7 +14,7 @@ Nguồn tham khảo:
 - Sách: 
 	- [Build an AI Agent (From Scratch), Hur & Song, Manning 2026](https://www.amazon.com/Build-Agent-Scratch-Jungjun-Hur/dp/1633434613) (viết tắt: BAA)
 	- [Foundations of Large Language Models, Xiao & Zhu, 2025](https://arxiv.org/pdf/2501.09223) (viết tắt: FLLM)
-	- [[Designing Multi-Agent Systems, Victor Dibia, 2025 (now shorten as DMAS)|Designing Multi-Agent Systems, Victor Dibia, 2025]] (viết tắt: DMAS)
+	- [Designing Multi-Agent Systems, Victor Dibia, 2025](https://www.amazon.com/dp/B0G2BCQQJY?plpRedirect=mhFallback&ref=clp_hp_h_pc&th=1) (viết tắt: DMAS)
 - Handbook:
 	- [[Google "Agents" whitepaper, Wiesinger et al., 2024 (now shorten as GAW)|Google "Agents" whitepaper, Wiesinger et al., 2024]] (viết tắt: GAW)
 - Project:
