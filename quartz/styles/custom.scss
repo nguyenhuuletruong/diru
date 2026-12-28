@@ -205,10 +205,13 @@ h6 {
   font-weight: 500;
 }
 
-// Cinzel is used for article titles and for headings known to be English (notes with
-// `cssclasses: [english]`).
+// Article titles use Palatino, which renders Vietnamese diacritics correctly. Headings in notes
+// known to be English (`cssclasses: [english]`) still use the Cinzel title font.
 .article-title,
-.page-header:has(~ article.english) .article-title,
+.page-header:has(~ article.english) .article-title {
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", "Palatino LT STD", serif;
+}
+
 article.english :is(h1, h2, h3) {
   font-family: var(--titleFont);
 }
