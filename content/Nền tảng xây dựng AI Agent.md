@@ -28,10 +28,10 @@ Cấu trúc bài viết:
 	- Kiến thức tổng hợp.
 	- Ứng dụng thực tế vào dự án.
 
-Một điều nhỏ nữa: cuối mỗi bài viết Evergreen, mình luôn đính kèm một tài khoản donation. Số tiền trong tài khoản này mình sẽ gửi đến trung tâm cứu trợ chó mèo. Đây là một việc nhỏ mình làm, với hy vọng giúp thế giới của các bé tốt đẹp hơn một chút.
+Một điều nhỏ nữa: cuối mỗi bài viết Evergreen, mình thường đính kèm một tài khoản donation. Số tiền trong tài khoản này mình sẽ gửi đến trung tâm cứu trợ chó mèo. Đây là một việc nhỏ mình làm, với hy vọng giúp thế giới của các bé tốt đẹp hơn một chút.
 
 Cảm ơn bạn đã dành thời gian ghé đọc. Nếu chủ đề này khiến bạn hứng thú, mời bạn khám phá tiếp theo danh sách dưới đây:
-1. [[Nền tảng hệ thống Agentic]] => ==`cần dịch ra tiếng việt`==
+1. [[Nền tảng hệ thống Agentic]]
 2. 
 3. 
 4. 
