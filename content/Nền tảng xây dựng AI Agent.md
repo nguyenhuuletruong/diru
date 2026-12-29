@@ -1,5 +1,6 @@
 ---
 publish: true
+socialImage: attachments/ai-agent-thumbnail.png
 ---
 
 Chào bạn,
